@@ -2,6 +2,17 @@
 # `date` only needs month precision (the day is not displayed).
 # `text` is Markdown.
 
+- date: 2026-12-01
+  text: >-
+    The [All-GCL dataset](/publication/2025-12-09_A_large-scale_dataset) now has an
+    [interactive explorer](https://eulerlab.github.io/all-gcl-website/#/) that runs in the browser.
+    Filter more than 80,000 cells by functional group, retinal location and recording conditions,
+    compare up to six of the 46 cell groups side by side, and open any cell to see its responses
+    to every stimulus, its receptive field and its position on the retina.
+    [Explorer](https://eulerlab.github.io/all-gcl-website/#/) ·
+    [Code](https://github.com/eulerlab/all-gcl-website) ·
+    [Dataset](https://huggingface.co/datasets/eulerlab/all-gcl)
+
 - date: 2026-11-23
   text: >-
     Launched [*On Doing Science*](https://dominicgonschorek.substack.com/), a newsletter about doing
