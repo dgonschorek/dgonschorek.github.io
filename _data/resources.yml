@@ -8,7 +8,7 @@
 #   credit      who is behind it, and the related paper (Markdown)
 #   description one or two sentences on what it contains and what it is useful for (Markdown)
 #   links       list of {label, url, icon}; icon is one of
-#               github, docs, tutorial, colab, data, paper, project
+#               github, docs, tutorial, colab, data, explorer, paper, project
 #               URLs starting with "/" are internal pages.
 
 - id: software
@@ -66,6 +66,7 @@
         - { label: "GitHub", icon: github, url: "https://github.com/eulerlab/all-GCL-manuscript" }
         - { label: "Tutorial", icon: tutorial, url: "https://github.com/eulerlab/all-GCL-manuscript/blob/main/notebooks/tutorials/plot_traces_and_triggers.ipynb" }
         - { label: "Dataset", icon: data, url: "https://huggingface.co/datasets/eulerlab/all-gcl" }
+        - { label: "Explorer", icon: explorer, url: "https://eulerlab.github.io/all-gcl-website/#/" }
         - { label: "Paper", icon: paper, url: "/publication/2025-12-09_A_large-scale_dataset" }
 
     - id: gcl-classifier
@@ -166,9 +167,11 @@
       description: >-
         Two-photon Ca²⁺ recordings from more than 80,000 neurons in the mouse ganglion cell layer, in
         NWB format, with standardized metadata and functional type assignments. Useful for population
-        analyses, cell-type classification and model training.
+        analyses, cell-type classification and model training. The interactive explorer lets you browse
+        cells, cell types and responses in the browser without downloading anything.
       links:
         - { label: "Dataset", icon: data, url: "https://huggingface.co/datasets/eulerlab/all-gcl" }
+        - { label: "Explorer", icon: explorer, url: "https://eulerlab.github.io/all-gcl-website/#/" }
         - { label: "Code", icon: github, url: "https://github.com/eulerlab/all-GCL-manuscript" }
         - { label: "Paper", icon: paper, url: "/publication/2025-12-09_A_large-scale_dataset" }
 
