@@ -71,8 +71,9 @@ function initMenu() {
     setOpen(!$nav.hasClass("is-open"));
   });
 
-  // Escape closes the menu and returns focus to the button
-  $nav.on("keydown", function (e) {
+  // Escape closes the menu and returns focus to the button. Listen on the document:
+  // Safari does not focus a button on click, so focus may still be on the page.
+  $(document).on("keydown", function (e) {
     if (e.key === "Escape" && $nav.hasClass("is-open")) {
       setOpen(false);
       $button.trigger("focus");
@@ -112,7 +113,7 @@ function initProfileLinks() {
     $wrapper.toggleClass("is-open", open);
   });
 
-  $wrapper.on("keydown", function (e) {
+  $(document).on("keydown", function (e) {
     if (e.key === "Escape" && $wrapper.hasClass("is-open") && !wideLayout.matches) {
       $button.attr("aria-expanded", "false").trigger("focus");
       $wrapper.removeClass("is-open");
