@@ -54,8 +54,8 @@ bundle exec jekyll serve -l
 
 Or with Docker: `docker compose up`.
 
-The JavaScript bundle (`assets/js/main.min.js`) is committed. After editing `assets/js/_main.js`
-or `assets/js/plugins/`, rebuild it with:
+The JavaScript bundle (`assets/js/main.min.js`, jQuery plus `assets/js/_main.js`) is committed.
+After editing `assets/js/_main.js`, rebuild it with:
 
 ```bash
 npm install

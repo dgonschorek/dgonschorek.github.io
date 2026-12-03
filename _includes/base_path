@@ -1,5 +1,8 @@
-{% if site.url %}
-  {% assign base_path = site.url | append: site.baseurl %}
-{% else %}
-  {% assign base_path = site.github.url %}
-{% endif %}
+{%- comment -%}
+  Prefix for internal links and assets: root-relative ("" or site.baseurl), so pages and their
+  assets always come from the host that served the page. site.url (the bare domain) is not the
+  host GitHub Pages serves (www, see CNAME); prefixing it made every asset and link cross-host,
+  which blocks the module script (CORS) and costs a redirect per request. Absolute URLs for
+  canonical and social tags are built separately in seo.html.
+{%- endcomment -%}
+{%- assign base_path = site.baseurl -%}
