@@ -10,6 +10,18 @@
 #   url       link to the post on Substack
 #   summary   optional, one or two sentences (Markdown)
 
+- date: 2026-12-03
+  title: "What If the Agent Makes the Discovery?"
+  series:
+    name: "Science in the Agentic Age"
+    url: "https://dominicgonschorek.substack.com/t/science-in-the-agentic-age"
+    part: 2
+  url: "https://dominicgonschorek.substack.com/p/what-if-the-agent-makes-the-discovery"
+  summary: >-
+    An agent works through the weekend and on Monday it has found a pattern in my data, an
+    explanation and a test that holds up. What would it take for me to still come away with an
+    insight of my own, and which questions would I rather work out myself?
+
 - date: 2026-11-23
   title: "Did I Do the Science?"
   subtitle: "On asking for help and knowing what to do with the answer"

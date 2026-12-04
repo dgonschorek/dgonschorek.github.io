@@ -2,6 +2,16 @@
 # `date` only needs month precision (the day is not displayed).
 # `text` is Markdown.
 
+- date: 2026-12-03
+  text: >-
+    Part 2 of *Science in the Agentic Age* is out on
+    [*On Doing Science*](https://dominicgonschorek.substack.com/):
+    [“What If the Agent Makes the Discovery?”](https://dominicgonschorek.substack.com/p/what-if-the-agent-makes-the-discovery)
+    asks what it would take to gain an insight of my own when an AI agent finds the pattern,
+    proposes the explanation and runs the test.
+    [Subscribe](https://dominicgonschorek.substack.com/subscribe) ·
+    [All posts](/blog/)
+
 - date: 2026-12-01
   text: >-
     The [All-GCL dataset](/publication/2025-12-09_A_large-scale_dataset) now has an
